@@ -4,7 +4,7 @@
 
 // Q2. Write a program in Java to swap two given numbers using a third variable.
 
-class Swapping {
+/* class Swapping {
 
     public static void main(String[] args) {
 
@@ -29,3 +29,4 @@ class Swapping {
 
 }
 
+ */

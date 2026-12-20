@@ -1,5 +1,5 @@
 
-class Swapping {
+class Swappingg {
     public static void main(String[] args) {
 
 
